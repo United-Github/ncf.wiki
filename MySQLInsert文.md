@@ -167,6 +167,36 @@ values (3, '借金について',
 再生手続とは債務者の事業や経済生活の再生を図る手続きであり、借金等の返済を行いながら事業や経済生活を継続したい人に向いています。
 破産手続きとは債務者の財産を金銭に変えて債権者に公平に分配する手続で、借金を無しにして再出発できます。', 1, 38);
 insert into card (small_header_id, title,  content, create_user, thx_point)
+values (4, '食料について',
+'地震発生後、支援物資が届くまで何日かかれます。
+備蓄食料は最低でも3日分は用意しておいた方がよいです。', 1, 23);
+insert into card (small_header_id, title,  content, create_user, thx_point)
+values (4, '物資が届くまで',
+'国にの支援物資が届く目でのタイムラグは3~5日です。また運が良ければ風呂、洗濯の設備が設置されるかもしれません。', 1, 10);
+insert into card (small_header_id, title,  content, create_user, thx_point)
+values (4, '物資が届かない',
+'避難所によっては支援物資が届かない、もしくは届いても全員分いきわたらない場合があります。
+最悪避難所を移動したほうがよいかもしれません。', 1, 38);
+insert into card (small_header_id, title,  content, create_user, thx_point)
+values (5, '持ち物で強弱を作らない',
+'避難所の中で資源を多く有している人もいますがこれは人間関係に強弱ができる原因になります。人間関係に強弱ができると集団の不和につながるので注意してください。', 1, 62);
+insert into card (small_header_id, title,  content, create_user, thx_point)
+values (5, '物資を見えるところに',
+'避難所を運営する場合、何があって何がないのか周りに伝えるためみんなが見える所に物資を置いた方がよいです。', 1, 31);
+insert into card (small_header_id, title,  content, create_user, thx_point)
+values (5, 'ペットについて',
+'ペットはほぼ間違いなく避難所に入れないでしょう。', 1, 61);
+insert into card (small_header_id, title,  content, create_user, thx_point)
+values (6, 'エコノミークラス症候群',
+'狭い場所で手足を縮めているとエコノミークラス症候群になります。
+車の中や避難所内で寝泊まりしていると起こりやすいので、長時間同じ姿勢を取らないようにしましょう。', 1, 65);
+insert into card (small_header_id, title,  content, create_user, thx_point)
+values (6, '感染症に注意',
+'避難所では感染症が流行しやすくなります。不潔な水や土に触れない、おにぎりなどはラップで包んで作るなどで予防できます。', 1, 56);
+insert into card (small_header_id, title,  content, create_user, thx_point)
+values (6, '脱水症状',
+'脱水症状には注意してください。脱水症状は必ずのどの渇きで現れるとは限りません。排尿の回数が減っているさいは注意して下さい。', 1, 30);
+insert into card (small_header_id, title,  content, create_user, thx_point)
 values (7, 'テレビの転倒防止',
 '以外と忘れがちなテレビの転倒予防、最近のテレビには転倒対策ができるようになっているものが多いそうです。転倒対策は至極単純で家具とテレビをバンドで固定するだけです。
 皆さんもやって見てください。', 1, 59);
