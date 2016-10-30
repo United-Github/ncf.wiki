@@ -261,6 +261,37 @@ values (9, 'ラップの使用法',
 insert into card (small_header_id, title,  content, create_user, thx_point)
 values (9, '液体ミルク',
 '最近では粉ミルク以外にも液体ミルクがあり乳児に飲ませる手間が少ないため非常に便利である。', 1, 71);
+insert into card (small_header_id, title,  content, create_user, thx_point)
+values (10, '物資の配布',
+'物資の配布を現地で行う際は必ず管理する人を立ててください。
+管理者が不在の場合現地で混乱が予想されます。', 1, 52);
+insert into card (small_header_id, title,  content, create_user, thx_point)
+values (10, '食料を送る際',
+'食料の賞味期限が長いものを選んでください。また、震災後期では非常食の他にもおいしい食べ物を送ってください。', 1, 13);
+insert into card (small_header_id, title,  content, create_user, thx_point)
+values (10, '第二の災害',
+'第二の災害とは救援物資が被災地を襲うことを言います。
+内容は送られてくる物資の消費ができなくなった、必要な物資が変わったなどで倉庫に物資がたまり倉庫を圧迫するなどです。', 1, 94);
+insert into card (small_header_id, title,  content, create_user, thx_point)
+values (11, '炊き出しについて',
+'炊き出しを行う際は必ず材料を持参しましょう。
+避難所の材料を絶対に使ってはなりません。', 1, 61);
+insert into card (small_header_id, title,  content, create_user, thx_point)
+values (11, 'プライバシーを守る',
+'傾聴ボランティアなどで聞いた話などを別の人に話さないでください。許可なく活動報告としてまとめないでください。', 1, 18);
+insert into card (small_header_id, title,  content, create_user, thx_point)
+values (11, '支援をする前に',
+'支援を行う前に何に困っているかなどを聞いても良いがその際には必ず何が得意か伝えるようにしましょう。
+被災地では何もかもが不足しています。何ができるかを伝えると相手も仕事を割り振りやすくなります。', 1, 17);
+insert into card (small_header_id, title,  content, create_user, thx_point)
+values (12, '募金の行き先',
+'募金を行う際は必ずどれくらい集まったか、どのように使われたのかどこかで必ず発表してください。', 1, 43);
+insert into card (small_header_id, title,  content, create_user, thx_point)
+values (12, 'どこかのだれか',
+'街頭で募金活動を行う際は自分たちがどんな集団であるかわかりやすくしておいた方がよいです。', 1, 54);
+insert into card (small_header_id, title,  content, create_user, thx_point)
+values (12, '募金する前に',
+'街頭で募金するよりも赤十字に募金した方が確実に被災者を助けることにつながります。', 1, 46);
 
 
 -- カードコンテンツ
