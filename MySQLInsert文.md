@@ -316,14 +316,14 @@ insert into card_content (card_id, file_name,file_name_origin , file_type) value
 
 -- request
 insert into request (parent_request_id, large_header_id, small_header_id, title, comment, resolved, created) values (
-    0, 1, 1, 'DNSってなんですか？', 'DNSサーバです', 0, '2004/02/01'
+    0, 1, 1, 'ペットの避難について', '犬を飼っているのですが、ペットを連れて避難してもよいのかが分からず不安です。ご存知の方はいらっしゃいますか？', 0, '2004/02/01'
 );
 insert into request (parent_request_id, large_header_id, small_header_id, title, comment, resolved,created) values (
-    0, 1, 1, '好きな食べ物は？', '麻婆豆腐', 0, '1998/02/01'
+    0, 1, 1, '水の確保の量について', '４人家族なのですが、どれだけの水を確保すれば大丈夫か知りたいです。', 0, '1998/02/01'
 );
 
 insert into request (parent_request_id, large_header_id, small_header_id, title, comment, resolved,created) values (
-    0, 1, 1, 'あああ', 'ほほほ', 0,'2016/02/01'
+    0, 1, 1, '津波が来た時に逃げるべき高さについて', '海の近くに住んでいる者ですが、基本的にどれぐらいの高さの建物・土地に避難すればよいですか？', 0,'2016/02/01'
 );
 
 ```
